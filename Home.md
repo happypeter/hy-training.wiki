@@ -1,7 +1,7 @@
 ### 视频
 
 - [saga](https://drive.google.com/file/d/1H2sI07-grer_r60hlsrgLToG_SAOdFP_/view?usp=sharing)
-
+- [2018年1月14日ES6数组方法](https://drive.google.com/file/d/1LL1jZOxHIzsL1vA2rkXjtL0eQLnlNTAG/view?usp=sharing)
 ### 教学目标
 
 案例：实现网上商城
